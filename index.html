@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسيقاتي - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">🎵 موسيقا<span>تي</span></div>
+        <ul>
+            <li><a href="index.html" class="active">الرئيسية</a></li>
+            <li><a href="store.html">المتجر</a></li>
+            <li><a href="gifts.html">الهدايا</a></li>
+            <li><a href="offers.html">العروض الخاصة</a></li>
+            <li><a href="about.html">نحن من</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>🎸 مرحباً بك في موسيقاتي</h1>
+    <p>الرائد في بيع الآلات الموسيقية في الأردن — جودة لا تُضاهى</p>
+    <a href="store.html" class="btn">تسوق الآن</a>
+    <a href="about.html" class="btn-outline">اعرف أكثر</a>
+</section>
+
+<div class="features-strip">
+    <div class="features-inner">
+        <div class="feature-item">
+            <span class="icon">🚚</span>
+            <h4>شحن سريع</h4>
+            <p>توصيل لجميع محافظات الأردن</p>
+        </div>
+        <div class="feature-item">
+            <span class="icon">🏅</span>
+            <h4>جودة مضمونة</h4>
+            <p>ضمان سنة على جميع المنتجات</p>
+        </div>
+        <div class="feature-item">
+            <span class="icon">💳</span>
+            <h4>دفع آمن</h4>
+            <p>بطاقة ائتمان أو كاش عند الاستلام</p>
+        </div>
+        <div class="feature-item">
+            <span class="icon">🎧</span>
+            <h4>دعم 24/7</h4>
+            <p>فريق متخصص دائماً بخدمتك</p>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2 class="section-title">منتجات مميزة</h2>
+    <div class="products-grid">
+
+        <div class="product-card">
+            <span class="badge badge-new">جديد</span>
+            <span class="product-icon">🎸</span>
+            <h3>جيتار كلاسيكي</h3>
+            <p>جيتار من خشب الأرز الطبيعي، مثالي للمبتدئين والمحترفين</p>
+            <div class="price">150 دينار</div>
+            <button class="btn-small" onclick="addToCart('جيتار كلاسيكي')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <span class="badge badge-sale">خصم 20%</span>
+            <span class="product-icon">🎹</span>
+            <h3>بيانو رقمي</h3>
+            <p>88 مفتاح، صوت احترافي، مثالي للبيت والأداء</p>
+            <div class="price">640 دينار</div>
+            <button class="btn-small" onclick="addToCart('بيانو رقمي')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <span class="product-icon">🪘</span>
+            <h3>طقم درمز</h3>
+            <p>طقم كامل 5 قطع، مناسب للمبتدئين والمحترفين</p>
+            <div class="price">350 دينار</div>
+            <button class="btn-small" onclick="addToCart('طقم درمز')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <span class="badge badge-new">جديد</span>
+            <span class="product-icon">🪗</span>
+            <h3>عود عربي</h3>
+            <p>عود أصيل من الخشب الطبيعي، صوت عميق وغني</p>
+            <div class="price">200 دينار</div>
+            <button class="btn-small" onclick="addToCart('عود عربي')">أضف للسلة</button>
+        </div>
+
+    </div>
+    <div style="text-align:center; margin-top:30px;">
+        <a href="store.html" class="btn">عرض جميع المنتجات</a>
+    </div>
+</div>
+
+<div style="background:#e3f2fd; padding:50px 20px;">
+    <div class="section" style="padding:0;">
+        <h2 class="section-title" style="color:#0D47A1;">آخر العروض الخاصة</h2>
+        <div class="offers-list">
+
+            <div class="offer-card">
+                <div class="offer-badge">30%<small>خصم</small></div>
+                <div class="offer-info">
+                    <h3>تخفيضات الصيف الكبرى</h3>
+                    <p>خصم 30% على جميع الجيتارات والكيبوردات — ينتهي خلال أسبوع</p>
+                    <a href="offers.html" class="btn-small">اكتشف العروض</a>
+                </div>
+            </div>
+
+            <div class="offer-card gold">
+                <div class="offer-badge">مجاني</div>
+                <div class="offer-info">
+                    <h3>شحن مجاني لأي طلب فوق 100 دينار</h3>
+                    <p>لجميع محافظات الأردن — لا شروط إضافية</p>
+                    <a href="store.html" class="btn-small">تسوق الآن</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h3>🎵 موسيقاتي</h3>
+            <p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010. نقدم أفضل الآلات بأفضل الأسعار.</p>
+        </div>
+        <div>
+            <h3>روابط سريعة</h3>
+            <a href="index.html">الرئيسية</a>
+            <a href="store.html">المتجر</a>
+            <a href="gifts.html">الهدايا</a>
+            <a href="offers.html">العروض</a>
+            <a href="about.html">نحن من</a>
+            <a href="contact.html">تواصل معنا</a>
+        </div>
+        <div>
+            <h3>تواصل معنا</h3>
+            <p>📍 عمان، شارع الرينبو، الأردن</p>
+            <p>📞 00962-6-1234567</p>
+            <p>✉️ info@mosiqati.jo</p>
+            <p>🕒 السبت - الخميس: 9ص - 9م</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 موسيقاتي - جميع الحقوق محفوظة | MOSIQATI Music Store</p>
+    </div>
+</footer>
+
+<div class="notification" id="notification">✅ تمت الإضافة إلى السلة!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
